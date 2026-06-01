@@ -71,7 +71,3 @@ The core persona architecture has been successfully validated against five core 
 * **Scenario 3 (Accountability):** Enforcing human-in-the-loop warning banners on executive summaries.
 * **Scenario 4 (Efficiency):** Generating administrative workflow templates for management reporting.
 * **Scenario 5 (Upskilling):** Creating multi-layered meta-prompts for cross-functional ideation workshops.
-
-```
-
-```
